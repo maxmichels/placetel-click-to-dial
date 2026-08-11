@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Datenschutzerklärung / Privacy Policy – Placetel Click-to-Dial</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    color: #1c1c1c;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f2; background: #1c1e22; }
+    a { color: #7db8ff; }
+  }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; border-top: 1px solid #ccc4; padding-top: 1.2rem; }
+  .lang-switch { margin-bottom: 2rem; font-size: 0.9rem; }
+  .updated { color: #767676; font-size: 0.9rem; }
+  ul { padding-left: 1.3rem; }
+</style>
+</head>
+<body>
+
+<p class="lang-switch"><a href="#de">Deutsch</a> · <a href="#en">English</a></p>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung – Placetel Click-to-Dial</h1>
+<p class="updated">Stand: 11. August 2026</p>
+
+<h2>Verantwortliche Stelle</h2>
+<p>
+  Max Michels<br>
+  E-Mail: <a href="mailto:zehntel_nachspeise_2e@icloud.com">zehntel_nachspeise_2e@icloud.com</a>
+</p>
+
+<h2>Was die Erweiterung macht</h2>
+<p>
+  "Placetel Click-to-Dial" ist eine Browsererweiterung (Chrome/Edge), mit der
+  Telefonnummern direkt aus dem Browser heraus über die REST-API des
+  Telekommunikationsanbieters <a href="https://www.placetel.de/" target="_blank" rel="noopener">Placetel GmbH</a>
+  angerufen werden können ("Click-to-Dial"/Callback). Beim Auslösen eines
+  Anrufs ruft Placetel zunächst das hinterlegte eigene SIP-Endgerät an und
+  verbindet danach zur Zielnummer. Es findet <strong>kein Audio im
+  Browser</strong> statt – die Erweiterung stößt den Anruf nur an.
+</p>
+
+<h2>Welche Daten verarbeitet werden</h2>
+<p><strong>Lokal auf dem Gerät gespeichert</strong> (über die Browser-Storage-API
+<code>chrome.storage.local</code>, verlässt das Gerät nicht von sich aus):</p>
+<ul>
+  <li>Placetel-API-Token (vom Nutzer selbst in den Erweiterungs-Einstellungen eingetragen)</li>
+  <li>Ausgewählte SIP-User-Kennung und optionaler Absendername</li>
+  <li>Eine lokale Liste der letzten 10 über die Erweiterung gewählten Telefonnummern mit Zeitpunkt</li>
+  <li>Ein/Aus- und Debug-Status der Erweiterung</li>
+</ul>
+<p><strong>An Placetel übertragen</strong> (ausschließlich als direkte Folge einer
+Nutzeraktion – Klick auf einen Anruf-Button, einen <code>tel:</code>-Link oder
+einen Kontextmenü-Eintrag – bzw. beim Laden des Popups/der Einstellungen, wenn
+ein API-Token hinterlegt ist):</p>
+<ul>
+  <li>Die gewählte Zielrufnummer, die SIP-User-Kennung und der Absendername, um den Rückruf auszulösen (<code>POST /v2/calls</code>)</li>
+  <li>Das API-Token als Authentifizierung (Bearer-Header) bei jeder Anfrage</li>
+  <li>Abrufe der eigenen Anrufliste und SIP-User-Liste des Nutzers (<code>GET /v2/calls</code>, <code>GET /v2/sip_users</code>, <code>GET /v2/me</code>)</li>
+</ul>
+<p>
+  Wie Placetel diese Daten weiterverarbeitet, regelt die
+  <a href="https://www.placetel.de/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung von Placetel</a>.
+</p>
+
+<h2>Zweck und Rechtsgrundlage</h2>
+<p>
+  Die Verarbeitung dient ausschließlich dazu, die vom Nutzer aktiv angestoßene
+  Anruf-Funktion bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO bzw. berechtigtes
+  Interesse an einer funktionierenden, selbst konfigurierten Werkzeugnutzung,
+  Art. 6 Abs. 1 lit. f DSGVO). Es findet keine Weiterverarbeitung zu anderen
+  Zwecken statt.
+</p>
+
+<h2>Kein Tracking, keine Weitergabe an Dritte</h2>
+<p>
+  Die Erweiterung enthält keine Analyse-, Tracking- oder Werbe-Tools. Es
+  werden keine Nutzungsdaten an den Entwickler oder sonstige Dritte
+  übertragen. Die einzige Datenübertragung erfolgt – wie oben beschrieben –
+  direkt an die vom Nutzer selbst konfigurierte Placetel-API, um die
+  angeforderte Funktion (Anruf auslösen) zu erbringen.
+</p>
+
+<h2>Speicherdauer und Löschung</h2>
+<p>
+  Lokal gespeicherte Daten verbleiben, bis der Nutzer sie über die
+  Erweiterung selbst löscht (z. B. "Historie leeren" im Popup, Zurücksetzen
+  der Einstellungen) oder die Erweiterung deinstalliert – in letzterem Fall
+  entfernt der Browser den gesamten lokalen Speicher der Erweiterung
+  automatisch. Der Entwickler selbst speichert keine Nutzerdaten auf eigenen
+  Servern.
+</p>
+
+<h2>Rechte der betroffenen Person</h2>
+<p>
+  Bezüglich lokal gespeicherter Daten kann der Nutzer diese jederzeit
+  selbst über die Erweiterung einsehen und löschen. Bezüglich der bei
+  Placetel verarbeiteten Daten (Anrufliste, Anrufinhalte des eigenen
+  Accounts) gelten die Auskunfts-, Berichtigungs- und Löschrechte gegenüber
+  Placetel als datenschutzrechtlich Verantwortlichem für diese
+  Verarbeitung. Für Fragen zur Erweiterung selbst kann sich der Nutzer an
+  die oben genannte Kontaktadresse wenden.
+</p>
+
+<h2>Änderungen dieser Erklärung</h2>
+<p>
+  Diese Datenschutzerklärung wird bei funktionalen Änderungen der
+  Erweiterung, die die Datenverarbeitung betreffen, aktualisiert. Das
+  Datum "Stand" oben zeigt die letzte Änderung.
+</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy Policy – Placetel Click-to-Dial</h1>
+<p class="updated">Last updated: August 11, 2026</p>
+
+<h2>Data controller</h2>
+<p>
+  Max Michels<br>
+  Email: <a href="mailto:zehntel_nachspeise_2e@icloud.com">zehntel_nachspeise_2e@icloud.com</a>
+</p>
+
+<h2>What this extension does</h2>
+<p>
+  "Placetel Click-to-Dial" is a browser extension (Chrome/Edge) that lets
+  users place phone calls directly from the browser via the REST API of the
+  telecommunications provider <a href="https://www.placetel.de/" target="_blank" rel="noopener">Placetel GmbH</a>
+  ("click-to-dial"/callback). When a call is triggered, Placetel first calls
+  the user's own configured SIP device, then connects it to the target
+  number. <strong>No audio is handled inside the browser</strong> — the
+  extension only initiates the call.
+</p>
+
+<h2>What data is processed</h2>
+<p><strong>Stored locally on the device</strong> (via the browser's
+<code>chrome.storage.local</code> API, does not leave the device on its own):</p>
+<ul>
+  <li>The user's own Placetel API token (entered by the user in the extension's Options page)</li>
+  <li>The selected SIP user ID and an optional caller name</li>
+  <li>A local list of the last 10 phone numbers dialed through the extension, with timestamps</li>
+  <li>The extension's on/off and debug-mode state</li>
+</ul>
+<p><strong>Sent to Placetel</strong> (only as a direct result of a user action —
+clicking a call button, a <code>tel:</code> link, or a context menu entry —
+or when the popup/options page loads and an API token is configured):</p>
+<ul>
+  <li>The dialed target number, SIP user ID, and caller name, to place the callback (<code>POST /v2/calls</code>)</li>
+  <li>The API token as authentication (Bearer header) on every request</li>
+  <li>Retrieval of the user's own call history and SIP user list (<code>GET /v2/calls</code>, <code>GET /v2/sip_users</code>, <code>GET /v2/me</code>)</li>
+</ul>
+<p>
+  How Placetel further processes this data is governed by
+  <a href="https://www.placetel.de/datenschutz" target="_blank" rel="noopener">Placetel's own privacy policy</a>.
+</p>
+
+<h2>Purpose and legal basis</h2>
+<p>
+  Processing serves solely to provide the call functionality the user
+  actively triggers. There is no further processing for any other purpose.
+</p>
+
+<h2>No tracking, no data shared with third parties</h2>
+<p>
+  The extension contains no analytics, tracking, or advertising tools. No
+  usage data is transmitted to the developer or any other third party. The
+  only data transmission is — as described above — directly to the
+  Placetel API the user has configured themselves, solely to perform the
+  requested action (placing a call).
+</p>
+
+<h2>Retention and deletion</h2>
+<p>
+  Locally stored data remains until the user deletes it through the
+  extension itself (e.g. "Clear history" in the popup, resetting settings)
+  or uninstalls the extension, at which point the browser automatically
+  removes all of the extension's local storage. The developer does not
+  store any user data on their own servers.
+</p>
+
+<h2>Your rights</h2>
+<p>
+  For locally stored data, the user can view and delete it at any time
+  directly through the extension. For data processed by Placetel (the
+  user's own call history and account data), the usual rights to access,
+  correction, and deletion apply against Placetel as the controller for
+  that processing. For questions about the extension itself, contact the
+  address above.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  This privacy policy will be updated whenever functional changes to the
+  extension affect data processing. The "Last updated" date above reflects
+  the most recent change.
+</p>
+</section>
+
+</body>
+</html>
