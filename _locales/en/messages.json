@@ -1,0 +1,47 @@
+{
+  "extName": { "message": "Placetel Click-to-Dial" },
+  "extDescription": { "message": "Place calls straight from your browser via Placetel callback — click a tel: link or dial a number." },
+
+  "popupTitle": { "message": "Click-to-Dial" },
+  "toggleTitle": { "message": "Toggle extension on/off" },
+  "openWindowTitle": { "message": "Open in separate window" },
+  "optionsButtonTitle": { "message": "Settings" },
+  "phonePlaceholder": { "message": "Enter phone number…" },
+  "callButton": { "message": "Call" },
+  "dialErrorMissingSettings": { "message": "Please set your API token and SIP user in the settings first." },
+  "dialErrorInvalidNumber": { "message": "Please enter a valid phone number." },
+  "tabLocalHistory": { "message": "History" },
+  "tabRemoteHistory": { "message": "Placetel history" },
+  "tabSipUsers": { "message": "SIP users" },
+  "clearButton": { "message": "Clear history" },
+  "localLogEmpty": { "message": "No calls yet." },
+  "loading": { "message": "Loading…" },
+  "errorBanner": { "message": "Failed to load. Please check your API token and SIP user in the settings." },
+  "copiedText": { "message": "Copied!" },
+  "statusIncoming": { "message": "Incoming" },
+  "statusOutgoing": { "message": "Outgoing" },
+  "statusMissed": { "message": "Missed" },
+  "statusVoicemail": { "message": "Voicemail" },
+
+  "optionsPageTitle": { "message": "Placetel Click-to-Dial – Settings" },
+  "optionsHeading": { "message": "Settings" },
+  "apiTokenLabel": { "message": "API token" },
+  "apiTokenPlaceholder": { "message": "Placetel API token" },
+  "apiTokenLinkText": { "message": "Get API token from Placetel ↗" },
+  "sipUserLabel": { "message": "SIP user" },
+  "sipUserPlaceholder": { "message": "Choose SIP user…" },
+  "fromNameLabel": { "message": "Caller name" },
+  "fromNamePlaceholder": { "message": "Company or person name" },
+  "debugModeLabel": { "message": "Debug mode (does not trigger real calls)" },
+  "saveButton": { "message": "Save" },
+  "savedStatus": { "message": "Saved." },
+  "optionsHint": {
+    "message": "Your SIP users are loaded automatically after saving."
+  },
+
+  "menuCallLink": { "message": "Call link" },
+  "menuCallSelectionTemplate": { "message": "Call \"%s\"" },
+  "menuOpenAddress": { "message": "Open address (Google Maps)" },
+
+  "contentMissingSettingsAlert": { "message": "Please set your API token and SIP user in the extension settings!" }
+}

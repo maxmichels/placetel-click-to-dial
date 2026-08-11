@@ -1,0 +1,47 @@
+{
+  "extName": { "message": "Placetel Click-to-Dial" },
+  "extDescription": { "message": "Telefonnummern und tel:-Links direkt aus dem Browser per Placetel-Callback anrufen." },
+
+  "popupTitle": { "message": "Click-to-Dial" },
+  "toggleTitle": { "message": "Erweiterung aktiv/inaktiv" },
+  "openWindowTitle": { "message": "In eigenem Fenster öffnen" },
+  "optionsButtonTitle": { "message": "Einstellungen" },
+  "phonePlaceholder": { "message": "Telefonnummer eingeben…" },
+  "callButton": { "message": "Anrufen" },
+  "dialErrorMissingSettings": { "message": "Bitte zuerst API-Token und SIPUID in den Einstellungen eintragen." },
+  "dialErrorInvalidNumber": { "message": "Bitte eine gültige Telefonnummer eingeben." },
+  "tabLocalHistory": { "message": "Historie" },
+  "tabRemoteHistory": { "message": "Placetel-Historie" },
+  "tabSipUsers": { "message": "SIP-User" },
+  "clearButton": { "message": "Historie leeren" },
+  "localLogEmpty": { "message": "Noch keine Anrufe." },
+  "loading": { "message": "Lädt…" },
+  "errorBanner": { "message": "Fehler beim Laden. Bitte API-Token und SIPUID in den Einstellungen prüfen." },
+  "copiedText": { "message": "Kopiert!" },
+  "statusIncoming": { "message": "Eingehend" },
+  "statusOutgoing": { "message": "Ausgehend" },
+  "statusMissed": { "message": "Verpasst" },
+  "statusVoicemail": { "message": "Mailbox" },
+
+  "optionsPageTitle": { "message": "Placetel Click-to-Dial – Einstellungen" },
+  "optionsHeading": { "message": "Einstellungen" },
+  "apiTokenLabel": { "message": "API-Token" },
+  "apiTokenPlaceholder": { "message": "Placetel API-Token" },
+  "apiTokenLinkText": { "message": "API-Token bei Placetel abrufen ↗" },
+  "sipUserLabel": { "message": "SIP-User" },
+  "sipUserPlaceholder": { "message": "SIP-User wählen…" },
+  "fromNameLabel": { "message": "Absendername" },
+  "fromNamePlaceholder": { "message": "Name der Firma/Person" },
+  "debugModeLabel": { "message": "Debug-Modus (löst keine echten Anrufe aus)" },
+  "saveButton": { "message": "Speichern" },
+  "savedStatus": { "message": "Gespeichert." },
+  "optionsHint": {
+    "message": "Nach dem Speichern werden deine SIP-User automatisch geladen."
+  },
+
+  "menuCallLink": { "message": "Link anrufen" },
+  "menuCallSelectionTemplate": { "message": "\"%s\" anrufen" },
+  "menuOpenAddress": { "message": "Adresse öffnen (Google Maps)" },
+
+  "contentMissingSettingsAlert": { "message": "Bitte API-Token und SIPUID in den Erweiterungs-Einstellungen eintragen!" }
+}

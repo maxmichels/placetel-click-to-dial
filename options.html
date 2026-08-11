@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de" data-i18n-doctitle="optionsPageTitle">
+  <head>
+    <meta charset="utf-8" />
+    <title>Placetel Click-to-Dial – Einstellungen</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="icons/icon-48.png" alt="" />
+      <h1 data-i18n="optionsHeading">Einstellungen</h1>
+    </header>
+
+    <form id="options-form" class="options">
+      <label class="field">
+        <span data-i18n="apiTokenLabel">API-Token</span>
+        <input type="password" id="api_token" data-i18n-placeholder="apiTokenPlaceholder" placeholder="Placetel API-Token" autocomplete="off" />
+        <a class="field-link" href="https://web.placetel.de/integrations/web_api" target="_blank" rel="noopener noreferrer" data-i18n="apiTokenLinkText">API-Token bei Placetel abrufen ↗</a>
+      </label>
+
+      <label class="field">
+        <span data-i18n="sipUserLabel">SIP-User</span>
+        <select id="sipuid">
+          <option value="" disabled selected data-i18n="sipUserPlaceholder">SIP-User wählen…</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span data-i18n="fromNameLabel">Absendername</span>
+        <input type="text" id="from_name" data-i18n-placeholder="fromNamePlaceholder" placeholder="Name der Firma/Person" />
+      </label>
+
+      <label class="field checkbox-field">
+        <input type="checkbox" id="debugmode" />
+        <span data-i18n="debugModeLabel">Debug-Modus (löst keine echten Anrufe aus)</span>
+      </label>
+
+      <button type="submit" id="save-button" class="button primary" data-i18n="saveButton">Speichern</button>
+      <p id="save-status" class="status-text" hidden></p>
+      <p class="hint" data-i18n-html="optionsHint">
+        Den API-Token findest du im Placetel-Kundenportal unter
+        <em>Einstellungen → API</em>. Nach dem Speichern werden deine SIP-User
+        automatisch geladen.
+      </p>
+    </form>
+
+    <script src="shared.js"></script>
+    <script src="i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

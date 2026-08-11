@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de" data-i18n-doctitle="popupTitle">
+  <head>
+    <meta charset="utf-8" />
+    <title>Placetel Click-to-Dial</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img id="toggle" class="logo" src="icons/icon-32.png" alt="" data-i18n-title="toggleTitle" title="Aktiv/Inaktiv umschalten" />
+      <span class="title" data-i18n="popupTitle">Click-to-Dial</span>
+      <button id="openwindow-button" class="icon-button" data-i18n-title="openWindowTitle" title="In eigenem Fenster öffnen">⤢</button>
+      <button id="options-button" class="icon-button" data-i18n-title="optionsButtonTitle" title="Einstellungen">⚙</button>
+    </header>
+
+    <section class="dial">
+      <input id="phone" class="input" type="text" data-i18n-placeholder="phonePlaceholder" placeholder="Telefonnummer eingeben…" autocomplete="off" />
+      <button id="call-button" class="button primary" data-i18n="callButton">Anrufen</button>
+    </section>
+    <p id="dial-error" class="error-text" hidden></p>
+
+    <nav class="tabs">
+      <button class="tab-button active" data-page="1" data-i18n="tabLocalHistory">Historie</button>
+      <button class="tab-button" data-page="2" data-i18n="tabRemoteHistory">Placetel-Historie</button>
+      <button class="tab-button" data-page="3" data-i18n="tabSipUsers">SIP-User</button>
+    </nav>
+
+    <section id="page-1" class="page">
+      <div class="page-toolbar">
+        <button id="clear-button" class="link-button" data-i18n="clearButton">Historie leeren</button>
+      </div>
+      <div id="local-log" class="list"></div>
+      <p class="empty-hint" id="local-log-empty" data-i18n="localLogEmpty" hidden>Noch keine Anrufe.</p>
+    </section>
+
+    <section id="page-2" class="page" hidden>
+      <div id="remote-log" class="list"></div>
+    </section>
+
+    <section id="page-3" class="page" hidden>
+      <div id="sip-users" class="list"></div>
+    </section>
+
+    <div id="loading" class="loading" data-i18n="loading">Lädt…</div>
+    <p id="error-banner" class="error-banner" data-i18n="errorBanner" hidden>
+      Fehler beim Laden. Bitte API-Token und SIPUID in den Einstellungen prüfen.
+    </p>
+
+    <script src="shared.js"></script>
+    <script src="i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
