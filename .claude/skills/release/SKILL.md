@@ -4,33 +4,20 @@ description: Bump the extension version and build a store-ready ZIP for Chrome W
 disable-model-invocation: true
 ---
 
-Prepare a new release of the Placetel Click-to-Dial extension.
+Prepare a new release of the Placetel Click-to-Dial extension by running the
+project's own release script — `scripts/build-release.sh`. That script is
+the single source of truth for the release process (it's documented in
+README.md and works identically for a human running it directly, without
+Claude). Do not reimplement its steps here.
 
-1. **Sanity-check before touching anything:**
-   - `_locales/de/messages.json` and `_locales/en/messages.json` have the
-     exact same set of keys (parse both as JSON, diff the key sets). Stop and
-     report if they differ — do not release with mismatched locales.
-   - `manifest.json` and both locale files are valid JSON.
-   - Every `*.js` file passes `node --check`.
-
-2. **Bump the version.** Read the current `version` from `manifest.json`.
-   Ask the user (or infer from context: bugfix → patch, new feature →
-   minor) which part to bump, unless `$ARGUMENTS` already specifies a
-   version (e.g. `/release 1.2.0`). Update `manifest.json` in place.
-
-3. **Build the ZIP.** From inside the extension folder, zip everything
-   needed to run the extension — exclude VCS/editor cruft and files the
-   stores don't need:
-
-   ```
-   zip -r ../placetel-click-to-dial-v<version>.zip . \
-     -x ".git/*" -x ".DS_Store" -x "*.DS_Store" -x ".claude/*"
-   ```
-
-   Keep `README.md` in the zip; it's harmless. `_locales/`, `icons/`,
-   `manifest.json`, and all `*.js`/`*.html`/`*.css` files must be included.
-
-4. **Report** the zip's path and the new version number, and remind the user
-   this still needs to be uploaded manually via the Chrome Web Store
-   Developer Dashboard and the Microsoft Edge Partner Center — this skill
-   only packages the file, it doesn't publish it.
+1. Determine the version: if `$ARGUMENTS` contains one (e.g. `/release
+   0.2.0`), use it. Otherwise read the current `version` from
+   `manifest.json` and ask the user, or infer a bump from context (bugfix →
+   patch, new feature → minor).
+2. Run `scripts/build-release.sh <version>` from the repo root.
+3. If it fails (locale key mismatch, invalid JSON, JS syntax error), stop
+   and report the exact error — don't try to silently fix or bypass it.
+4. On success, report the resulting ZIP path under `dist/` and the new
+   version, and remind the user this still needs to be uploaded manually via
+   the Chrome Web Store Developer Dashboard and the Microsoft Edge Partner
+   Center — this only packages the file, it doesn't publish it.

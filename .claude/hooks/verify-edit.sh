@@ -11,6 +11,9 @@ case "$f" in
   *.js)
     node --check "$f"
     ;;
+  *.sh)
+    bash -n "$f"
+    ;;
   */_locales/*/messages.json|*manifest.json)
     python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f"
     ;;

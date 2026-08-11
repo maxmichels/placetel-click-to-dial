@@ -42,7 +42,12 @@ host permissions) slow down Chrome Web Store / Edge Add-ons review.
 
 ## Release workflow
 
-- Bump `version` in `manifest.json` before every store submission.
+- Releases are built with `scripts/build-release.sh <version>` — it
+  validates locale parity/JSON/JS syntax, bumps `version` in
+  `manifest.json`, and zips into `dist/`. This script is the source of
+  truth; don't reimplement its steps elsewhere (the `/release` skill just
+  calls it). It also works standalone, without Claude — see README.md
+  "Build & Release".
 - Branch + PR workflow: don't commit release-bound changes directly to
   `main`; open a PR.
 
